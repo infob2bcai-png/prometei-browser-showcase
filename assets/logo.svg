@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" role="img" aria-labelledby="title desc">
+  <title>Prometei approved transparent logo</title>
+  <desc>Approved Prometei flame mark retraced from the accepted image. Transparent background. Five color line-shapes, no white background.</desc>
+  <g id="prometei_flame_mark" fill-rule="evenodd">
+    <path id="top_crimson" fill="#D30A2A" d="M 635,70 L 444,502 L 591,657 L 791,438 Z M 637,181 L 742,432 L 590,601 L 492,494 L 628,192 Z"/>
+    <path id="left_scarlet" fill="#FC3505" d="M 444,339 L 266,707 L 607,970 L 635,948 L 481,824 L 477,790 L 574,678 L 410,510 L 434,451 L 439,453 L 462,399 Z M 388,547 L 523,680 L 440,775 L 439,790 L 316,696 Z"/>
+    <path id="right_orange" fill="#FD7B03" d="M 817,324 L 799,384 L 824,442 L 518,782 L 675,950 L 655,969 L 666,970 L 685,986 L 683,990 L 730,957 L 569,779 L 846,480 L 935,673 L 635,812 L 663,840 L 990,694 L 885,459 Z"/>
+    <path id="left_amber" fill="#FDAC03" d="M 266,742 L 380,1140 L 584,986 Z M 330,835 L 527,985 L 400,1082 L 392,1065 Z M 661,963 L 610,1002 L 638,1023 L 690,986 L 669,977 Z"/>
+    <path id="right_gold" fill="#FDC603" d="M 990,725 L 684,860 L 829,1061 L 832,1071 L 578,1071 L 579,1066 L 650,1015 L 637,1023 L 637,1018 L 614,1004 L 635,982 L 466,1109 L 882,1110 Z M 930,794 L 880,987 L 862,1041 L 744,875 Z"/>
+  </g>
+</svg>

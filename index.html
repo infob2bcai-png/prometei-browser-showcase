@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111b2d">
+  <title>Prometei Browser · Браузер с Консультантом</title>
+  <meta name="description" content="Prometei Browser, боковая панель Консультанта и демонстрация настройки рабочего сценария.">
+  <link rel="canonical" href="https://prometei-browser.pages.dev/">
+  <link rel="alternate" hreflang="ru" href="https://prometei-browser.pages.dev/">
+  <link rel="alternate" hreflang="en" href="https://prometei-browser.pages.dev/en/">
+  <link rel="alternate" hreflang="x-default" href="https://prometei-browser.pages.dev/">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/settings.js" defer></script>
+</head>
+<body class="browser-site">
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="mast"><div class="wrap mast-inner">
+    <a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Prometei Browser</span></a>
+    <nav aria-label="Разделы сайта"><a href="#workflow">Как работаем</a><a href="#settings">Настройки</a><a href="#download">Установка</a></nav>
+    <div class="language" role="group" aria-label="Язык">
+      <span aria-current="true">RU</span>
+      <a href="/en/" hreflang="en" lang="en" aria-label="English">EN</a>
+    </div>
+  </div></header>
+  <main id="main">
+  <section class="wrap hero browser-hero">
+    <div class="hero-copy"><p class="eyebrow">Браузер · локальная тестовая сборка</p><h1>Страница и агент<br>в одном окне</h1><p class="lead">Открывайте нужные сайты и работайте с Консультантом в боковой панели. Выбирайте, что передать из страницы, на какие источники опираться и когда требуется подтверждение.</p><div class="actions"><a class="button" href="#settings">Попробовать настройки <span class="arrow" aria-hidden="true">→</span></a><a class="button secondary" href="#download">Установка <span class="arrow" aria-hidden="true">→</span></a><a class="button secondary" href="https://github.com/infob2bcai-png/prometei-browser-showcase">GitHub <span class="arrow" aria-hidden="true">↗</span></a></div></div>
+    <div class="browser-window"><div class="window-label"><span>Prometei Browser</span><span>Демо</span></div><div class="browser-work"><div class="page-mock"><strong>Проект C0</strong><span>Материалы проекта</span><p>Проектирование выполняется по выбранным разделам. Состав и стоимость уточняются в расчёте.</p></div><div class="side-mock"><strong>Консультант</strong><small>Выделенный фрагмент готов к отправке</small><p>Что входит в проект?</p><span class="mock-action">Проверить источник</span></div></div></div>
+  </section>
+  <section class="wrap section" id="workflow"><div class="section-heading"><h2>Как работать с агентом</h2><p>В тестовом профиле браузера проверили чтение выделенного текста и его источника. Подтверждённая передача в рабочий сценарий проходит через существующие права платформы.</p></div><div class="browser-flow"><ol class="timeline"><li><span>01</span><div><b>Открыть страницу</b><small>Выделить нужный фрагмент</small></div></li><li><span>02</span><div><b>Задать вопрос</b><small>Проверить текст и его источник</small></div></li><li><span>03</span><div><b>Подтвердить действие</b><small>Продолжить в диалоге или подготовить заявку</small></div></li></ol><div><h3>Пример связки с CRM360</h3><p>Посмотрите, как проверенный ответ сотрудника возвращается клиенту в исходный диалог.</p><a class="button secondary" href="https://prometei-portfolio.pages.dev/cases/assistant-crm360/">Открыть кейс <span class="arrow" aria-hidden="true">↗</span></a></div></div></section>
+  <section class="wrap section" id="recovery">
+    <div class="section-heading"><h2>Запись после обрыва связи</h2><p>Проверили Beauty и Pronto в тестовой сборке Prometei Browser 155.0.8059.26 с расширением 0.0.161 на платформе V6.</p></div>
+    <div class="journey">
+      <article><h3>До подтверждения</h3><p>Консультант сохранил идентификатор операции Pronto и привязал его к исходному диалогу.</p></article>
+      <article><h3>Сразу после клика</h3><p>В тесте остановили мост и прервали ответ на создание. Вкладка Beauty автоматически дочитала результат операции.</p></article>
+      <article><h3>Одна подтверждённая запись</h3><p>Beauty и исходный диалог показали одинаковый номер и статус. В Pronto осталась одна запись. Повторных кликов и перезагрузок было ноль.</p></article>
+    </div>
+  </section>
+  <section class="section browser-section" id="settings"><div class="wrap"><div class="section-heading"><h2>Настройки агента</h2><p>В демонстрации ниже можно изменить контекст, источники и порядок подтверждения действий. Выбор применяется к примеру на этой странице.</p></div>
+    <form class="settings-grid" data-settings><div class="settings-fields"><label class="setting"><span>Контекст страницы</span><select name="context"><option value="0">Выделенный фрагмент</option><option value="1">Только текст вопроса</option></select></label><label class="setting"><span>Источники ответа</span><select name="sources"><option value="0">База знаний проекта</option><option value="1">Только переданный текст</option></select></label><label class="setting"><span>Действия по заявке</span><select name="permission"><option value="0">Черновик с подтверждением</option><option value="1">Только ответ в диалоге</option></select></label></div><div class="settings-preview"><h3>Предпросмотр конфигурации</h3><dl><div><dt>Context</dt><dd data-setting="context">Выделенный фрагмент</dd></div><div><dt>Sources</dt><dd data-setting="sources">База знаний проекта</dd></div><div><dt>Actions</dt><dd data-setting="permission">Черновик с подтверждением</dd></div></dl><button class="button browser-download" type="button" data-export>Скачать пример JSON ↓</button><p class="settings-status" role="status" data-settings-status></p></div></form>
+    <div class="provider-guide"><h3>Как выбрать модель в рабочем Консультанте</h3><p>Откройте «Настройки → Поставщик ИИ → +», добавьте поставщика и выберите модель в открытом диалоге. Для локального Ollama обновите список моделей после запуска сервиса. В тестовой конфигурации также доступны провайдеры OpenAI, Anthropic, Google, Qwen и GigaChat.</p></div>
+  </div></section>
+  <section class="wrap section" id="download"><div class="product-band"><div><p class="eyebrow">Windows</p><h2>Установка браузера</h2><p>Готовим публичный установщик для Windows x64. Работу Консультанта уже можно изучить в демонстрации на этой странице.</p></div><div><a class="button secondary" href="https://github.com/infob2bcai-png/prometei-browser-showcase">GitHub <span class="arrow" aria-hidden="true">↗</span></a></div></div></section></main>
+  <footer class="footer"><div class="wrap footer-inner"><span>Prometei Browser · Разработка продуктов</span><div><a href="https://github.com/infob2bcai-png/prometei-browser-showcase">GitHub <span class="arrow" aria-hidden="true">↗</span></a><a href="https://prometei-portfolio.pages.dev/">Портфолио <span class="arrow" aria-hidden="true">↗</span></a></div></div></footer>
+</body>
+</html>
