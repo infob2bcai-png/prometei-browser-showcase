@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Прометей Браузер</title>
+    <link>https://prometei-browser.pages.dev/updates/windows-x64/appcast.xml</link>
+    <item>
+      <title>Обновление Прометея · выпуск 3</title>
+      <description>Обновление браузера с сохранением профиля.</description>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>155.0.8059.26</sparkle:shortVersionString>
+      <pubDate>Fri, 18 Dec 2026 17:55:41 GMT</pubDate>
+      <enclosure url="https://github.com/infob2bcai-png/prometei-browser-showcase/releases/download/windows-155.0.8059.26-r3/Prometei-Browser-P1-Release-155.0.8059.26-x64-Setup.exe" length="216017104" type="application/octet-stream" sparkle:os="windows-x64" sparkle:edSignature="qqoqirz6NH0FjoAgABZFqV3ugGKwEsEj0n+68nohRPGsnBYPUam6tCZQ/I0qT2+jTih0IoMrmhPE0PqNVTErDA==" />
+    </item>
+  </channel>
+</rss>
