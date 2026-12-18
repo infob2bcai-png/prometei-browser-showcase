@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111b2d">
+  <meta name="theme-color" content="#f7f7f4">
   <title>Prometei Browser · Browser with Consultant</title>
   <meta name="description" content="Prometei Browser, the Consultant side panel and a configurable workflow demo.">
   <link rel="canonical" href="https://prometei-browser.pages.dev/en/">
@@ -11,7 +11,7 @@
   <link rel="alternate" hreflang="en" href="https://prometei-browser.pages.dev/en/">
   <link rel="alternate" hreflang="x-default" href="https://prometei-browser.pages.dev/">
   <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
-  <link rel="preload" href="/assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <script>let mode; try { mode = localStorage.getItem('prometei-browser-theme'); } catch {} document.documentElement.dataset.theme = ['light', 'dark'].includes(mode) ? mode : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';</script>
   <link rel="stylesheet" href="/styles.css">
   <script src="/settings.js" defer></script>
 </head>
@@ -20,30 +20,57 @@
   <header class="mast"><div class="wrap mast-inner">
     <a class="brand" href="/en/"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Prometei Browser</span></a>
     <nav aria-label="Site sections"><a href="#workflow">Workflow</a><a href="#settings">Settings</a><a href="#download">Installation</a></nav>
-    <div class="language" role="group" aria-label="Language">
+    <div class="language" role="group" aria-label="Language and theme">
       <a href="/" hreflang="ru" lang="ru" aria-label="Русский">RU</a>
       <span aria-current="true">EN</span>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true"><path d="M20.9 13.4A9 9 0 0 1 10.6 3.1a9 9 0 1 0 10.3 10.3Z"/></svg></button>
     </div>
   </div></header>
   <main id="main">
-  <section class="wrap hero browser-hero">
-    <div class="hero-copy"><p class="eyebrow">Browser · local test build</p><h1>A page and an agent<br>in one window</h1><p class="lead">Open websites and work with the Consultant in a side panel. Choose which page context to share, which sources to use and when an action needs confirmation.</p><div class="actions"><a class="button" href="#settings">Try the settings <span class="arrow" aria-hidden="true">→</span></a><a class="button secondary" href="#download">Installation <span class="arrow" aria-hidden="true">→</span></a><a class="button secondary" href="https://github.com/infob2bcai-png/prometei-browser-showcase">GitHub <span class="arrow" aria-hidden="true">↗</span></a></div></div>
-    <div class="browser-window"><div class="window-label"><span>Prometei Browser</span><span>Preview</span></div><div class="browser-work"><div class="page-mock"><strong>C0 project</strong><span>Project documentation</span><p>Design work is organized into selected sections. The estimate shows scope and price.</p></div><div class="side-mock"><strong>Consultant</strong><small>Selected text ready to share</small><p>What is included in the design?</p><span class="mock-action">Review the source</span></div></div></div>
+  <section class="wrap hero">
+    <div class="hero-copy"><p class="release-status"><span aria-hidden="true"></span>Windows x64 · test build</p><h1>Prometei Browser</h1>
+    <p class="lead">Your websites and the Consultant in one window. Share the relevant part of a page, check the sources and approve actions in Prometei services.</p></div>
+    <div class="hero-action actions"><a class="button" href="#workflow">See it in action <span class="arrow" aria-hidden="true">→</span></a><a class="button secondary" href="#download">Installation </a></div>
   </section>
-  <section class="wrap section" id="workflow"><div class="section-heading"><h2>How to work with the agent</h2><p>In a test browser profile, we verified capture of selected text and its source. Handoff to a platform workflow follows the existing access rules.</p></div><div class="browser-flow"><ol class="timeline"><li><span>01</span><div><b>Open a page</b><small>Select the relevant passage</small></div></li><li><span>02</span><div><b>Ask a question</b><small>Review the text and its source</small></div></li><li><span>03</span><div><b>Confirm an action</b><small>Continue the chat or prepare a request</small></div></li></ol><div><h3>CRM360 workflow example</h3><p>See how a staff-approved reply reaches the customer in the original conversation.</p><a class="button secondary" href="https://prometei-portfolio.pages.dev/en/cases/assistant-crm360/">Open case study <span class="arrow" aria-hidden="true">↗</span></a></div></div></section>
+  <section class="wrap showcase" id="workflow" aria-labelledby="workflow-title" data-browser-demo>
+    <div class="showcase-bar">
+      <h2 id="workflow-title">Browser in action</h2>
+      <div class="scenario-switch" role="group" aria-label="Demo scenarios">
+        <button type="button" aria-pressed="true" aria-controls="browser-project" data-scenario="project">Page answer</button>
+        <button type="button" aria-pressed="false" aria-controls="browser-beauty" data-scenario="beauty">Beauty booking</button>
+      </div>
+    </div>
+    <div class="browser-window" id="browser-project" data-scene="project">
+      <div class="browser-tab"><img src="/assets/logo.svg" width="18" height="18" alt=""> <span>House project C0</span></div>
+      <div class="browser-bar"><span class="browser-back" aria-hidden="true">←</span><span class="browser-address">prometeidesign.pages.dev</span><span class="panel-label">Consultant</span></div>
+      <div class="browser-work">
+        <article class="demo-page"><div class="demo-page-copy"><h3>House project C0</h3><p>Architecture and building systems</p></div><img class="demo-photo" src="/assets/c0-facade.avif" width="1200" height="546" alt="Timber facade of house C0"><div class="demo-page-copy"><p><mark>Concept design covers floor plans and a facade concept.</mark></p></div></article>
+        <div class="demo-panel"><div class="panel-head"><img src="/assets/logo.svg" width="18" height="18" alt=""><h3>Consultant</h3></div><div class="panel-body"><p class="panel-context">Selected passage shared</p><p class="message">What do I receive at the concept stage?</p><p>Floor plans and a facade concept. You can use them to discuss the room layout and exterior.</p><details class="panel-source"><summary>Answer source</summary><p>The highlighted passage in the C0 project demo.</p></details></div></div>
+      </div>
+    </div>
+    <div class="browser-window" id="browser-beauty" data-scene="beauty" hidden>
+      <div class="browser-tab"><img src="/assets/logo.svg" width="18" height="18" alt=""> <span>Book with Beauty</span></div>
+      <div class="browser-bar"><span class="browser-back" aria-hidden="true">←</span><span class="browser-address">Prometei / Beauty</span><span class="panel-label">Consultant</span></div>
+      <div class="browser-work">
+        <article class="demo-page beauty-page"><div class="demo-page-copy"><h3>Book with Beauty</h3><p>Sample booking</p></div><div class="booking-card"><p class="success">Confirmed</p><dl><div><dt>Booking number</dt><dd>DEMO-104</dd></div><div><dt>Time</dt><dd>10:00–10:30</dd></div></dl></div></article>
+        <div class="demo-panel"><div class="panel-head"><img src="/assets/logo.svg" width="18" height="18" alt=""><h3>Consultant</h3></div><div class="panel-body"><p class="panel-context">Connection restored</p><p class="message">Was my booking saved?</p><p>Yes. Your booking number is DEMO-104. Its status is Confirmed.</p><a class="detail-link" href="#recovery">What we tested <span class="arrow" aria-hidden="true">→</span></a></div></div>
+      </div>
+    </div>
+    <p class="showcase-caption">Demonstration with sample data. <a href="https://prometei-portfolio.pages.dev/en/cases/assistant-crm360/">CRM360 integration case <span class="arrow" aria-hidden="true">↗</span></a></p>
+  </section>
   <section class="wrap section" id="recovery">
     <div class="section-heading"><h2>A booking survives a lost connection</h2><p>We tested Beauty and Pronto in Prometei Browser 155.0.8059.26 with extension 0.0.161 on platform V6.</p></div>
     <div class="journey">
-      <article><h3>Before confirmation</h3><p>The Consultant saved the Pronto operation ID and associated it with the original conversation.</p></article>
-      <article><h3>Right after the click</h3><p>The test stopped the bridge and interrupted the create response. The Beauty tab automatically retrieved the original result.</p></article>
-      <article><h3>One confirmed booking</h3><p>Beauty and the original conversation displayed the same booking number and status. Pronto held one booking, with zero repeat clicks or page reloads.</p></article>
+      <article><h3>Operation ID saved</h3><p>Before the click, the Consultant linked the Pronto operation to the original conversation.</p></article>
+      <article><h3>Result recovered</h3><p>After the bridge stopped, the Beauty tab retrieved the result automatically.</p></article>
+      <article><h3>One Pronto booking</h3><p>The tab and original conversation showed the same number and status, with zero repeat clicks or page reloads.</p></article>
     </div>
   </section>
   <section class="section browser-section" id="settings"><div class="wrap"><div class="section-heading"><h2>Agent settings</h2><p>The demo below lets you adjust context, sources and action approvals. The selection applies to this page’s example.</p></div>
     <form class="settings-grid" data-settings><div class="settings-fields"><label class="setting"><span>Page context</span><select name="context"><option value="0">Selected text</option><option value="1">Question only</option></select></label><label class="setting"><span>Answer sources</span><select name="sources"><option value="0">Project knowledge base</option><option value="1">Shared text only</option></select></label><label class="setting"><span>Request actions</span><select name="permission"><option value="0">Draft with confirmation</option><option value="1">Reply in chat only</option></select></label></div><div class="settings-preview"><h3>Configuration preview</h3><dl><div><dt>Context</dt><dd data-setting="context">Selected text</dd></div><div><dt>Sources</dt><dd data-setting="sources">Project knowledge base</dd></div><div><dt>Actions</dt><dd data-setting="permission">Draft with confirmation</dd></div></dl><button class="button browser-download" type="button" data-export>Download sample JSON ↓</button><p class="settings-status" role="status" data-settings-status></p></div></form>
     <div class="provider-guide"><h3>Choose a model in the Consultant</h3><p>Open Settings → AI Provider → +, add a provider and choose a model in the current conversation. For local Ollama, refresh the model list after starting the service. The test configuration also lists OpenAI, Anthropic, Google, Qwen and GigaChat.</p></div>
   </div></section>
-  <section class="wrap section" id="download"><div class="product-band"><div><p class="eyebrow">Windows</p><h2>Install the browser</h2><p>The public Windows x64 installer is in preparation. You can explore the Consultant in the demo on this page.</p></div><div><a class="button secondary" href="https://github.com/infob2bcai-png/prometei-browser-showcase">GitHub <span class="arrow" aria-hidden="true">↗</span></a></div></div></section></main>
+  <section class="wrap section" id="download"><div class="product-band"><div><p class="eyebrow">Windows x64</p><h2>Install the browser</h2><p>The public Windows x64 installer is in preparation. You can explore the Consultant in the demo on this page.</p></div><div><a class="button secondary" href="https://github.com/infob2bcai-png/prometei-browser-showcase">GitHub <span class="arrow" aria-hidden="true">↗</span></a></div></div></section></main>
   <footer class="footer"><div class="wrap footer-inner"><span>Prometei Browser · Product engineering</span><div><a href="https://github.com/infob2bcai-png/prometei-browser-showcase">GitHub <span class="arrow" aria-hidden="true">↗</span></a><a href="https://prometei-portfolio.pages.dev/en/">Portfolio <span class="arrow" aria-hidden="true">↗</span></a></div></div></footer>
 </body>
 </html>
